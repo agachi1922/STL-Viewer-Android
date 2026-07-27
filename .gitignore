@@ -1,0 +1,16 @@
+# Android Studio
+.idea/
+*.iml
+
+# Build
+build/
+app/build/
+
+# Gradle
+.gradle/
+
+# Local config
+local.properties
+
+# APK
+*.apk
